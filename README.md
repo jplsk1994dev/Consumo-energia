@@ -25,4 +25,4 @@ $$Custo = Consumo_{mensal} \cdot Valor_{kWh}$$
 3. Abra o terminal ou prompt de comando na pasta do arquivo.
 4. Execute o comando:
    ```bash
-   python nome_do_seu_arquivo.py
+   consumo-energia.py
